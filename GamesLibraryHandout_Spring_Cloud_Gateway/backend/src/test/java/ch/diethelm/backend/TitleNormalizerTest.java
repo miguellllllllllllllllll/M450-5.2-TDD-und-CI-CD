@@ -14,14 +14,13 @@ class TitleNormalizerTest {
 
     @Test
     void normalize_collapsesMultipleSpaces() {
-        String str = "The Legend  of Zelda";
-        assertEquals("The Legend of Zelda", str.replaceAll("\\s+", " "));
+        String title = "The Legend  of Zelda";
+        assertEquals("The Legend of Zelda", TitleNormalizer.normalize(title));
     }
 
     @Test
     void normalize_capitalisesFirstLetter() {
-        assertEquals("Zelda",
-                "z".toUpperCase(Locale.ROOT) + "elda");
+        assertEquals("Zelda", TitleNormalizer.normalize("zelda"));
     }
 
 

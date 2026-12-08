@@ -1,8 +1,11 @@
 package ch.diethelm.backend;
 
+import java.util.Locale;
+
 public class TitleNormalizer {
 
     public static String normalize(String title) {
-        return title.trim();
+        title = title.trim().replaceAll("\\s+", " ");
+        return title.substring(0, 1).toUpperCase(Locale.ROOT) + title.substring(1);
     }
 }
