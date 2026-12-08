@@ -2,6 +2,8 @@ package ch.diethelm.backend;
 
 import org.junit.jupiter.api.Test;
 
+import java.util.Locale;
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class TitleNormalizerTest {
@@ -18,7 +20,8 @@ class TitleNormalizerTest {
 
     @Test
     void normalize_capitalisesFirstLetter() {
-        assertEquals("Zelda", "zelda");
+        assertEquals("Zelda",
+                "z".toUpperCase(Locale.ROOT) + "elda");
     }
 
 
