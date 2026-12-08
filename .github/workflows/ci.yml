@@ -6,7 +6,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        service: [backend, eureka-server, gateway, games-service, steam-service]
+        service: [GamesLibraryHandout_Spring_Cloud_Gateway/backend, eureka-server-app, GamesLibraryHandout_Spring_Cloud_Gateway/gateway, GamesLibraryHandout_Spring_Cloud_Gateway/steam-service]
     steps:
       - uses: actions/checkout@v4
 
