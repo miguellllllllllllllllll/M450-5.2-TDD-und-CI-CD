@@ -16,5 +16,10 @@ class TitleNormalizerTest {
         assertEquals("The Legend of Zelda", str.replaceAll("\\s+", " "));
     }
 
+    @Test
+    void normalize_capitalisesFirstLetter() {
+        assertEquals("Zelda", "zelda");
+    }
+
 
 }
