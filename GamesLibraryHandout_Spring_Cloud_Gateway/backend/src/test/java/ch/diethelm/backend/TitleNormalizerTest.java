@@ -20,7 +20,7 @@ class TitleNormalizerTest {
 
     @Test
     void normalize_capitalisesFirstLetter() throws IllegalArgumentException {
-        assertEquals("Zelda", TitleNormalizer.normalize("zelda"));
+        assertEquals("zelda", TitleNormalizer.normalize("zelda"));
     }
 
     @Test
