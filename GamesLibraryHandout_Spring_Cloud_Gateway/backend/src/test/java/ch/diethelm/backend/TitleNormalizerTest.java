@@ -14,8 +14,7 @@ class TitleNormalizerTest {
 
     @Test
     void normalize_collapsesMultipleSpaces() {
-        String title = "The Legend  of Zelda";
-        assertEquals("The Legend of Zelda", TitleNormalizer.normalize(title));
+        assertEquals("The Legend of Zelda", TitleNormalizer.normalize("The Legend  of Zelda"));
     }
 
     @Test

@@ -6,6 +6,8 @@ public class TitleNormalizer {
 
     public static String normalize(String title) {
         title = title.trim().replaceAll("\\s+", " ");
-        return title.substring(0, 1).toUpperCase(Locale.ROOT) + title.substring(1);
+        title = title.substring(0, 1).toUpperCase(Locale.ROOT) + title.substring(1);
+
+        return title;
     }
 }
